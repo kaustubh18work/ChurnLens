@@ -1,0 +1,38 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# macOS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Local / generated data
+data/processed/
+data/interim/
+data/output/
+notebooks/
+telco_real_*.csv
+
+# Local MLflow / experiment artifacts
+mlruns/
+
+# Generated reports
+*.pdf
+
+# Local logs / temp
+*.log
+tmp/
+temp/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Docker
+*.tar

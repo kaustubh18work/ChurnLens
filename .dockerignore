@@ -1,0 +1,43 @@
+# Local Python environment
+.venv/
+venv/
+env/
+
+# Python cache / test cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE / OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Git
+.git/
+.gitignore
+
+# Development data / notebooks
+data/
+notebooks/
+
+# Local experiment / tracking files
+mlruns/
+.gradio/
+*.log
+
+# Temporary / generated files
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# Generated customer reports
+*.pdf
+
+# Docker files that do not need to be copied as application data
+docker-compose*.yml
+telco_real_*.csv

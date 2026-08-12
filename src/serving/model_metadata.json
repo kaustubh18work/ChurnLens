@@ -1,0 +1,29 @@
+{
+  "model": "XGBoost",
+  "tracking": "MLflow",
+  "serving": "FastAPI + Gradio",
+  "deployment": "Docker",
+  "model_run": "3b1a41221fc44548aed629fa42b762e0",
+  "run_name": "wise-smelt-612",
+  "model_trained_utc": "2025-08-19",
+  "application_release": "2026-08-12",
+  "threshold": 0.35,
+  "customer_input_features": 19,
+  "engineered_model_features": 30,
+  "metrics": {
+    "roc_auc": 0.8367317678059365,
+    "precision": 0.4904153354632588,
+    "recall": 0.820855614973262,
+    "f1": 0.614,
+    "train_time_seconds": 0.7084879875183105,
+    "prediction_time_seconds": 0.0044460296630859375
+  },
+  "technology": {
+    "python": "3.11",
+    "mlflow": "2.14.1",
+    "scikit_learn": "1.5.2",
+    "gradio": "3.36.1",
+    "gradio_client": "0.17.0",
+    "shap": "0.46.0"
+  }
+}

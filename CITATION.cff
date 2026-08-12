@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "ChurnLens"
+message: "If you use or reference this project, please cite it as a software project."
+type: software
+authors:
+  - family-names: Suryawanshi
+    given-names: Kaustubh
+    affiliation: "Independent portfolio project"
+date-released: 2026-08-12
+version: "1.0.0"
+license: MIT
