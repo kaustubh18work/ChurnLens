@@ -692,7 +692,7 @@ Data Science / Machine Learning Engineering portfolio project focused on:
 **Machine Learning · Explainable AI · MLOps · Backend Systems · Cloud Deployment**
 
 GitHub:  
-https://github.com/kaustubh18work
+GitHub: [github.com/Kauatubh-Suryawanshi](https://github.com/Kauatubh-Suryawanshi)
 
 LinkedIn :
 http://linkedin.com/in/kaustubh-suryawanshi18
